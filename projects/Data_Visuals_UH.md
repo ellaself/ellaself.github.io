@@ -2,13 +2,13 @@
 layout: project
 type: project
 image: img/UHGL.png
-title: "UH-GameLink"
+title: "University of Hawai'i Energy Reports "
 date: 2026
 published: true
 labels:
-  - video games
-  - App
-  - Final project
+  - Visualizations 
+  - Python
+  - Dashboard 
 summary: "Data Visualizations for all UH Systems PV savings, production, and expenses histroically"
 ---
 
