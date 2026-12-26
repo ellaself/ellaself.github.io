@@ -1,7 +1,7 @@
 ---
 layout: project
 type: project
-image: img/bar-chart-icon-vector.jpg
+image: img/BarChart.jpg
 title: "University of Hawai'i Energy Reports"
 date: 2026
 published: true
