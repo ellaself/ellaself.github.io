@@ -1,21 +1,21 @@
 ---
 layout: project
 type: project
-image: img/UHGL.png
-title: "University of Hawai'i Energy Reports "
+image: img/bar-chart-icon-vector.jpg
+title: "University of Hawai'i Energy Reports"
 date: 2026
 published: true
 labels:
   - Visualizations 
   - Python
   - Dashboard 
-summary: "Data Visualizations for all UH Systems PV historical savings, production, and expenses"
+summary: "Data visualizations of all UH Systems PV historical savings, production, and expenses."
 ---
 
 <div class="pb-5 pt-2">
   <img
     class="img-fluid d-block mx-auto"
-    src="/Users/ellaself/Documents/GitHub/ellaself.github.io/img/cotton/Data-visuals.png"
+    src="/img/cotton/Data-visuals.png"
     style="width: 80%;">
 </div>
 
