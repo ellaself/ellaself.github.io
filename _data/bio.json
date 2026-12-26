@@ -13,7 +13,6 @@
     ]
   },
   "interests": [
-    { "name": "AI models" },
     { "name": "LLM" },
     { "name": "Data Anaylsis" },
     { "name": "Software Engineering" }
@@ -21,11 +20,11 @@
   "skills": [
     {
       "name": "Languages and Frameworks",
-      "keywords": [ "C", "C++", "Java", "HTML", "CCS<br>"]
+      "keywords": ["Python", "C", "C++", "Java", "HTML", "CCS"," JavaScript","TypeScript <br>"]
     },
     {
-      "name": "Toolsets/OS",
-      "keywords": [ "MacOS", "Git/GitHub", "Excel", "TI LaunchPad" ]
+      "name": "Frameworks and Development Tools",
+      "keywords": [ "Agile", "CI/CD", "Figma", "Git", "React", "Next.js", "NextAuth.js", "PostgreSQL", "Prisma", "Vercel"]
     }
   ],
   "education": [
@@ -64,11 +63,22 @@
       "company": "Sparky Surf School",
       "position": "Surf Instructor",
       "website": "https://www.sparkyssurfschool.com/",
-      "startDate": "Jul 2025",
-      "endDate": "Present",
+      "startDate": "Jul 2024",
+      "endDate": "Aug 2025",
       "summary": "",
       "highlights": [
           "To maintain our business’ five star rating, I perform the highest degree of service for our clientele. Surfing is a dangerous sport and the open ocean is unpredictable. My work requires taking decisive action to ensure optimal safety and experience for my students. In addition to this, I provide constructive feedback and motivation to push through adversity. My standard of work has honed my ability to use quick thinking, a technical eye, and concise words in order to give a once in a lifetime experience."
+      ]
+    },
+    {
+      "company": "Moku Surf Shop",
+      "position": "Surf Instructor",
+      "website": "https://www.mokuhawaii.surf/",
+      "startDate": "Aug 2023",
+      "endDate": "Jan 2026",
+      "summary": "",
+      "highlights": [
+          "As a surf instructor at Moku, I provide personalized instruction to individuals of varying ages, backgrounds, and athletic abilities. Working in a dynamic ocean environment requires me to continuously assess changing conditions, anticipate potential risks, and adapt my teaching methods to accommodate individual needs. Through clear communication, patience, and constructive feedback, I foster an environment that encourages confidence and personal growth. This position has strengthened my leadership, situational awareness, and ability to make effective decisions under pressure while maintaining a high standard of customer service."
       ]
     }
   ],
@@ -82,6 +92,28 @@
       "summary": "",
       "highlights": [
         "My work at Privateer was to expand and improve upon Playwright end-to-end (E2E) test suites to increase the reliability of Privateer's applications, optimize continuous integration (CI) pipelines, and validate user interface functionality of their platform Elements."
+      ]
+    },
+    {
+      "company": "Purple Mai'a",
+      "position": "Software Intern",
+      "website": "https://www.purplemaia.org/",
+      "startDate": "Jan 2027",
+      "endDate": "Current",
+      "summary": "",
+      "highlights": [
+        "Incoming intern for Purple Mai'a, supporting conservation and restoration of Hawaiian land and culture. Project details yet to be disclosed."
+      ]
+    },
+    {
+      "company": "NSF SCRIPE",
+      "position": "Software Intern",
+      "website": "https://www.purplemaia.org/",
+      "startDate": "Jan 2027",
+      "endDate": "Current",
+      "summary": "",
+      "highlights": [
+        "Undergraduate Research Internship, project details have yet disclosed."
       ]
     }
   ],
