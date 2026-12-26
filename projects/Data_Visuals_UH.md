@@ -1,7 +1,7 @@
 ---
 layout: project
 type: project
-image: img/BarChart.jpg
+image: img/BarChart.png
 title: "University of Hawai'i Energy Reports"
 date: 2026
 published: true
