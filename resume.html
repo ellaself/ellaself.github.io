@@ -330,7 +330,7 @@ layout: home
               {% if entry.endDate %}
 
                 {% if entry.endDate != "Present" %}
-                  {{ entry.endDate | slice: 0,4 }}
+                  {{ entry.endDate | slice: 0,12}}
                 {% else %}
                   {{ entry.endDate }}
                 {% endif %}
